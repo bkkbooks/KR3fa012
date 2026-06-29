@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa012/tls/v1/juan/45
+seq: 45
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 天官圖
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa012.xml
+hash: sha256:da940e59ce515dcb31c07fa9e928a76201a7f049f6208e4c421406f2ae962cd3
